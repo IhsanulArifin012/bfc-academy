@@ -25,8 +25,11 @@
     }
   ],
   "env": {
+    "APP_NAME": "BFC Academy",
     "APP_ENV": "production",
-    "APP_DEBUG": "false",
+    "APP_KEY": "base64:L4kMYGl4mEDhTWt9JlHUQuhYOeU9xoyGhgSoKSS1WII=",
+    "APP_DEBUG": "true",
+    "APP_URL": "https://bfc-academy-h7xvu5d24-finn-979c.vercel.app",
     "APP_STORAGE": "/tmp/storage",
     "APP_CONFIG_CACHE": "/tmp/storage/framework/cache/config.php",
     "APP_EVENTS_CACHE": "/tmp/storage/framework/cache/events.php",
@@ -34,8 +37,13 @@
     "APP_ROUTES_CACHE": "/tmp/storage/framework/cache/routes.php",
     "APP_SERVICES_CACHE": "/tmp/storage/framework/cache/services.php",
     "VIEW_COMPILED_PATH": "/tmp/storage/framework/views",
-    "CACHE_DRIVER": "array",
     "LOG_CHANNEL": "stderr",
-    "SESSION_DRIVER": "cookie"
+    "LOG_LEVEL": "debug",
+    "DB_CONNECTION": "mysql",
+    "CACHE_DRIVER": "array",
+    "SESSION_DRIVER": "cookie",
+    "SESSION_LIFETIME": "120",
+    "QUEUE_CONNECTION": "sync",
+    "FILESYSTEM_DISK": "local"
   }
 }
